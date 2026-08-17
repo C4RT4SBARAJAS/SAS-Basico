@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_test_dataset",
+  "source_file": "curso.sas",
+  "source_blob_sha": "6b34202baa32e507307d117cf50c7fbec4786f92",
+  "source_commit": "532e2894c41e3f24ff794e807c25c1389302d160",
+  "notes": "The DATA step builds a small dataset (test) from inline CARDS data (2 rows: id/name/dept) exactly as authored. The original script never displays the data it builds, so a PROC PRINT was appended to give the run observable output — same technique the lesson introduces, just made visible."
+}
